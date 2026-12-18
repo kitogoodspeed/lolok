@@ -1,0 +1,22 @@
+{
+  "name": "My MicMask Repo",
+  "base": [
+    {
+      "id": "hubert",
+      "name": "HuBERT Base",
+      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/hubert_base.onnx"
+    },
+    {
+      "id": "rmvpe",
+      "name": "RMVPE",
+      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/rmvpe.onnx"
+    }
+  ],
+  "models": [
+    {
+      "id": "contoh_suara_1",
+      "name": "Nama Karakter",
+      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/model_suara.zip"
+    }
+  ]
+}
