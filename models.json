@@ -3,12 +3,12 @@
   "base": [
     {
       "id": "hubert",
-      "name": "HuBERT Base",
+      "name": "hubert_base.onnx",
       "url": "https://huggingface.co/MidFord327/Hubert-Base-ONNX/resolve/main/hubert_base.onnx"
     },
     {
       "id": "rmvpe",
-      "name": "RMVPE",
+      "name": "rmvpe.onnx",
       "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.onnx"
     }
   ],
