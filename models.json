@@ -11,5 +11,17 @@
       "name": "RMVPE",
       "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.onnx"
     }
+  ],
+  "models": [
+    {
+      "id": "zeta_test",
+      "name": "Zeta Test",
+      "files": [
+        {
+          "name": "zetaTest.zip",
+          "url": "https://github.com/kitogoodspeed/lolok/releases/download/v1.0/zetaTest.zip"
+        }
+      ]
+    }
   ]
 }
