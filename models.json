@@ -1,23 +1,21 @@
 {
-  "name": "Base Models",
+  "name": "Custom",
   "base": [
     {
-      "id": "hubert",
-      "name": "hubert.onnx",
-      "file": "hubert.onnx",
+      "id": "hubert_base",
+      "name": "hubert_base.onnx",
       "url": "https://huggingface.co/MidFord327/Hubert-Base-ONNX/resolve/main/hubert_base.onnx"
     },
     {
       "id": "rmvpe",
       "name": "rmvpe.onnx",
-      "file": "rmvpe.onnx",
       "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.onnx"
     }
   ],
   "models": [
     {
       "id": "zeta_test",
-      "name": "Zeta Test",
+      "name": "zeta_test",
       "files": [
         {
           "name": "zetaTest.zip",
