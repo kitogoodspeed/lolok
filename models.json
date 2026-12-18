@@ -1,22 +1,15 @@
 {
-  "name": "My MicMask Repo",
+  "name": "Base Models",
   "base": [
     {
       "id": "hubert",
       "name": "HuBERT Base",
-      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/hubert_base.onnx"
+      "url": "https://huggingface.co/MidFord327/Hubert-Base-ONNX/resolve/main/hubert_base.onnx"
     },
     {
       "id": "rmvpe",
       "name": "RMVPE",
-      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/rmvpe.onnx"
-    }
-  ],
-  "models": [
-    {
-      "id": "contoh_suara_1",
-      "name": "Nama Karakter",
-      "url": "https://huggingface.co/DOMAIN/REPO/resolve/main/model_suara.zip"
+      "url": "https://huggingface.co/lj1995/VoiceConversionWebUI/resolve/main/rmvpe.onnx"
     }
   ]
 }
